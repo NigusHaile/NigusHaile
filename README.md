@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi, I'm Nigus Bezabh Haile 👋
+# Hi, I am Nigus Bezabh Haile 👋
 
-### AI/ML Engineer · Computer Vision · Medical AI · Deep Learning
+### AI/ML Engineer || Computer Vision || Medical AI || Deep Learning
 
 *Building intelligent systems that connect AI research with real-world impact.*
 
